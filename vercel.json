@@ -1,4 +1,9 @@
 {
+  "redirects": [
+    { "source": "/marien", "destination": "/", "permanent": false },
+    { "source": "/marien/", "destination": "/", "permanent": false },
+    { "source": "/marien/index.html", "destination": "/", "permanent": false }
+  ],
   "rewrites": [
     { "source": "/", "destination": "/marien/index.html" },
     { "source": "/((?!marien/).*)", "destination": "/marien/$1" }
