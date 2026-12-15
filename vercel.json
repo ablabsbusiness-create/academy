@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/marien/index.html" },
+    { "source": "/((?!marien/).*)", "destination": "/marien/$1" }
+  ]
+}
